@@ -24,6 +24,9 @@ header {
 header img {
   height: 64px;
 }
+img {
+  height: 460px; 
+} /*Petita modificació al css perque la imatge no dobresurti dels eu lloc.*/
 
 nav a {
   display: inline-block;
