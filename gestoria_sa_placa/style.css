@@ -81,3 +81,26 @@ footer {
     padding: 4px 16px 16px;
   }
 }
+
+/* Taules (afegit a la sessió de taules) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 20px;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  padding-bottom: 6px;
+}
+
+th, td {
+  padding: 8px 12px;
+  border: 1px solid #D5DEE8;
+  text-align: left;
+}
+
+th {
+  background-color: #EEF3F7;
+}

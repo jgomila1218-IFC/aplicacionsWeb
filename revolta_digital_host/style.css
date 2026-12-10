@@ -25,19 +25,6 @@ header img {
   height: 64px;
 }
 
-img {
-  height: 460px;
-}
-
-/*Petita modificació al css perque la imatge no sobresurti dels eu lloc.*/
-.targeta {
-  height: 200px;
-}
-
-.estrelles {
-  height: 100px;
-}
-
 nav a {
   display: inline-block;
   margin-left: 8px;
@@ -60,9 +47,7 @@ main {
   border-radius: 10px;
 }
 
-h1,
-h2,
-h3 {
+h1, h2, h3 {
   color: #1F6F8B;
 }
 
@@ -91,9 +76,31 @@ footer {
     justify-content: center;
     padding: 12px;
   }
-
   main {
     margin: 12px;
     padding: 4px 16px 16px;
   }
+}
+
+/* Taules (afegit a la sessió de taules) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 20px;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  padding-bottom: 6px;
+}
+
+th, td {
+  padding: 8px 12px;
+  border: 1px solid #D5DEE8;
+  text-align: left;
+}
+
+th {
+  background-color: #EEF3F7;
 }
