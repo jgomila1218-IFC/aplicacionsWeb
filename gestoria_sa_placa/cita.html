@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Demanar cita</title>
+</head>
+
+<body>
+    <header>
+        <a href="gestoria_principal.html"><img src="logo_gestoria.png" alt="logo de la estoria"></a>
+        <nav>
+            <a href="gestoria_principal.html">Inici</a>
+            <a href="serveis.html">Serveis</a>
+            <a href="contacte.html">Contacte</a>
+            <a href="cita.html">Demanar cita</a>
+        </nav>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Cita</h2>
+        <form action="https://httpbin.org/get">
+            <label for="nom_llinatges">Nom i llinatges:</label>
+            <input type="text" name="nom_llinatges" id="nom_llinatges">
+            
+            <label for="correu">E-mail:</label>
+            <input type="email" name="correu" id="correu">
+            
+            <label for="telefon">Telèfon: </label>
+            <input type="tel" name="telefon" id="telefon">
+
+            <label for="dia">Dia:</label>
+            <input type="date" name="dia" id="dia">
+
+            <label for="hora">Hora: </label>
+            <input type="time" name="hora" id="hora">
+
+            <label for="persones">Persones: </label>
+            <input type="number" name="persones" id="persones">
+            
+            <p><button type="submit">Enviar</button></p>
+
+        </form>
+    </main>
+
+</body>
+<footer>Gestoria Sa Plaça, plaça des Mercat, 3, Manacor</footer>
+
+</html>
