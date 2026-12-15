@@ -22,25 +22,54 @@
 
     <main>
         <h2>Cita</h2>
-        <form action="https://httpbin.org/get">
-            <label for="nom_llinatges">Nom i llinatges:</label>
-            <input type="text" name="nom_llinatges" id="nom_llinatges">
-            
-            <label for="correu">E-mail:</label>
-            <input type="email" name="correu" id="correu">
-            
-            <label for="telefon">Telèfon: </label>
-            <input type="tel" name="telefon" id="telefon">
 
-            <label for="dia">Dia:</label>
-            <input type="date" name="dia" id="dia">
 
-            <label for="hora">Hora: </label>
-            <input type="time" name="hora" id="hora">
+        <form method="post" action="https://httpbin.org/post">
+            <fieldset>
+                <legend>Les teves dades</legend>
 
-            <label for="persones">Persones: </label>
-            <input type="number" name="persones" id="persones">
-            
+                <label for="nom_llinatges">Nom i llinatges:</label>
+                <input type="text" name="nom_llinatges" id="nom_llinatges" required>
+
+                <label for="correu">E-mail:</label>
+                <input type="email" name="correu" id="correu" required>
+
+                <label for="telefon">Telèfon: </label>
+                <input type="tel" name="telefon" id="telefon" pattern="{9}">
+            </fieldset>
+            <fieldset>
+                <legend>La teva cita</legend>
+                <label for="servei">Servei de la gestoria</label>
+                <select name="servei" id="servei">
+                    <option value="renda">Declaracio de la renda</option>
+                    <option value="alta">Alta d'autonom</option>
+                    <option value="nomina">Nomina d'empleats</option>
+                </select>
+
+                <br>
+                <input type="radio" name="pres" id="pres" value="presencial">
+                <label for="pres">Presencial</label>
+                <input type="radio" name="pres" id="pres" value="telefonica">
+                <label for="pres">telefonica</label>
+                <br>
+
+                <label for="dia">Dia:</label>
+                <input type="date" name="dia" id="dia" required min="2027-01-07">
+
+                <label for="hora">Hora: </label>
+                <input type="time" name="hora" id="hora">
+
+                <label for="persones">Persones: </label>
+                <input type="number" name="persones" id="persones">
+                <label for="comentaris">Comentaris</label>
+                <textarea name="comentaris" id="comentaris" rows="3" maxlength="300">Sense comentaris.</textarea>
+
+            </fieldset>
+
+
+            <input type="checkbox" name="privadesa" id="privadesa" value="acceptar" required>
+            <label for="privadesa">Acceptar les condicions de privadesa</label>
+
             <p><button type="submit">Enviar</button></p>
 
         </form>
