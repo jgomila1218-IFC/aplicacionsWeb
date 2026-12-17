@@ -11,7 +11,9 @@
 <body>
     <header>
         <h1><a href="revolta_digital_host_principal.html"><img src="img/logopetit.png" alt="logopetit.png"></a>Revolta
-            Digital Host</h1>
+            Digital Host
+        </h1>
+        
         <p><strong>Hosting verd, proper i fiable </strong></p>
         <nav>
             <a href="serveis.html">SERVEIS</a>
@@ -22,38 +24,56 @@
     </header>
     <main>
         <h2>Comandes</h2>
+        <aside>
+            <p>
+                Reserva ara i obtendras un 15% de descompte
+            </p>
+        </aside>
         <form action="https://httpbin.org/get" method="get">
             <fieldset>
                 <legend>Dades personals</legend>
 
                 <label for="nom">Nom i llinatges</label>
-                <input type="text" name="nom" id="nom">
+                <input type="text" name="nom" id="nom" required>
 
                 <label for="correu">Correu electronic</label>
-                <input type="email" name="correu" id="correu">
+                <input type="email" name="correu" id="correu" required>
 
                 <label for="telefon">Telefon</label>
-                <input type="tel" name="telefon" id="telefon">
+                <input type="tel" name="telefon" id="telefon" required>
                 <label for="ubicacio">Direcció de destí</label>
-                <input type="text" name="ubicacio" id="ubicacio">
+                <input type="text" name="ubicacio" id="ubicacio" required>
             </fieldset>
 
             <fieldset>
                 <legend>Comanda del rpoducte</legend>
                 <p>
-                    <input type="radio" name="pla" id="plaBasic">
+                    <input type="radio" name="pla" id="plaBasic" value="plaBasic" checked>
                     <label for="pla">Pla basic (5,99€/mes)</label>
                 </p>
 
                 <p>
-                    <input type="radio" name="pla" id="plaPlus">
+                    <input type="radio" name="pla" id="plaPlus" value="plaPlus">
                     <label for="pla">Pla Plus (14,99€/mes)</label>
+                </p>
+
+                <p>
+                    <label for="usuaris">Selecciona el nombre maxim s'usuaris simmultanis</label>
+                    <select name="numUsuaris" id="usuaris" required>
+                        <option value="10">10 Usuaris</option>
+                        <option value="20">20 Usuaris</option>
+                        <option value="50">50 Usuaris</option>
+                        <option value="100">100 Usuaris</option>
+                        <option value="300">300 Usuaris</option>
+                        <option value="500">500 Usuaris</option>
+                    </select>
                 </p>
 
                 <p>
                     <input type="checkbox" name="IA" id="expansioIA">
                     <label for="IA">Expansió de IA (18,00€/mes)</label>
                 </p>
+
                 <p>
                     <input type="checkbox" name="propina" id="propina">
                     <label for="propina">Propina per café (2,99€)</label>
@@ -67,7 +87,9 @@
     <footer>
         <p>Podeu trobar la nostra seu física al <a
                 href="https://www.google.com/maps/place/CIFP+Polit%C3%A8cnic+Llevant/@39.5617444,3.198836,18z/data=!4m6!3m5!1s0x1296490c7c47e9c7:0x69f4dbf744f51192!8m2!3d39.5617442!4d3.1998113!16s%2Fg%2F11v0qzl_fz?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D">Carrer
-                ses Tapareres, 32, 07500 Manacor, Illes Balears</a></p>
+                ses Tapareres, 32, 07500 Manacor, Illes Balears</a>
+        </p>
+
         <p>
             Si voleu contactar amb nosaltres podeu fer-ho a través de <a
                 href="mailto:RevoltaDH@protonmail.com">RevoltaDH@protonmail.com</a>
