@@ -22,7 +22,7 @@
     </header>
     <main>
         <h2>Comandes</h2>
-        <form action="https://httpget.org/post">
+        <form action="https://httpbin.org/get" method="get">
             <fieldset>
                 <legend>Dades personals</legend>
 
@@ -37,10 +37,30 @@
                 <label for="ubicacio">Direcció de destí</label>
                 <input type="text" name="ubicacio" id="ubicacio">
             </fieldset>
-            
+
             <fieldset>
                 <legend>Comanda del rpoducte</legend>
+                <p>
+                    <input type="radio" name="pla" id="plaBasic">
+                    <label for="pla">Pla basic (5,99€/mes)</label>
+                </p>
+
+                <p>
+                    <input type="radio" name="pla" id="plaPlus">
+                    <label for="pla">Pla Plus (14,99€/mes)</label>
+                </p>
+
+                <p>
+                    <input type="checkbox" name="IA" id="expansioIA">
+                    <label for="IA">Expansió de IA (18,00€/mes)</label>
+                </p>
+                <p>
+                    <input type="checkbox" name="propina" id="propina">
+                    <label for="propina">Propina per café (2,99€)</label>
+                </p>
+
             </fieldset>
+            <p><button type="submit">Enviar</button></p>
         </form>
 
     </main>
